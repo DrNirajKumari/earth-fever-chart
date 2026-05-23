@@ -1,4 +1,4 @@
-# 🌡️ Earth Fever Chart
+# Earth Fever Chart
 
 A Python script that downloads real NASA GISTEMP temperature data and analyses
 how global surface temperatures have changed since 1880.
